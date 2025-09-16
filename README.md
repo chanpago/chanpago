@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+저는 찬파고에요
+
 <!--
 **chanpago/chanpago** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
